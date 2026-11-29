@@ -1,0 +1,41 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"llama.cpp/vendor/nlohmann/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 3,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"id" : "nlohmann::@571c45157359e4e33cd1",
+	"name" : "nlohmann",
+	"paths" : 
+	{
+		"build" : "llama.cpp/vendor/nlohmann",
+		"source" : "llama.cpp/vendor/nlohmann"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

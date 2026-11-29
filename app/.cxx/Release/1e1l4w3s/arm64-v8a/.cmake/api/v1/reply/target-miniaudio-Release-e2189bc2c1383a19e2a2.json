@@ -1,0 +1,41 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"llama.cpp/vendor/miniaudio/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 3,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"id" : "miniaudio::@0cc307689041b97034fe",
+	"name" : "miniaudio",
+	"paths" : 
+	{
+		"build" : "llama.cpp/vendor/miniaudio",
+		"source" : "llama.cpp/vendor/miniaudio"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

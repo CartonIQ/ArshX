@@ -1,0 +1,90 @@
+{
+  "buildFiles": [
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/cmake/build-info.cmake",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/cmake/common.cmake",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/cmake/license.cmake",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/cmake/llama-config.cmake.in",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/cmake/win-app.cmake",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/ggml/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/ggml/cmake/common.cmake",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/ggml/cmake/ggml-config.cmake.in",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/ggml/src/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/src/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/hash/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/miniaudio/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/nlohmann/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/sheredom/CMakeLists.txt",
+    "/data/data/com.termux/files/home/ArshX/app/src/main/cpp/llama.cpp/vendor/stb/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/data/data/com.termux/files/usr/bin/ninja",
+      "-C",
+      "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/data/data/com.termux/files/usr/bin/ninja",
+    "-C",
+    "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "arshx_engine::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "arshx_engine",
+      "output": "/data/data/com.termux/files/home/ArshX/app/build/intermediates/cxx/Release/1e1l4w3s/obj/arm64-v8a/libarshx_engine.so",
+      "runtimeFiles": []
+    },
+    "ggml::@94de48a0d5830e0c5d2f": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml",
+      "output": "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a/llama.cpp/ggml/src/libggml.a"
+    },
+    "ggml-base::@94de48a0d5830e0c5d2f": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml-base",
+      "output": "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a/llama.cpp/ggml/src/libggml-base.a"
+    },
+    "ggml-cpu::@94de48a0d5830e0c5d2f": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "ggml-cpu",
+      "output": "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a/llama.cpp/ggml/src/libggml-cpu.a"
+    },
+    "llama::@fb8c1886b26de7beabc1": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "llama",
+      "output": "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a/llama.cpp/src/libllama.a"
+    },
+    "vendor-hash::@33048eebb93bf90e24ac": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "vendor-hash",
+      "output": "/data/data/com.termux/files/home/ArshX/app/.cxx/Release/1e1l4w3s/arm64-v8a/llama.cpp/vendor/hash/libvendor-hash.a"
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/data/data/com.termux/files/home/android-ndk-r29/toolchains/llvm/prebuilt/linux-aarch64/bin/clang.lld",
+      "cppCompilerExecutable": "/data/data/com.termux/files/home/android-ndk-r29/toolchains/llvm/prebuilt/linux-aarch64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp",
+    "cxx",
+    "c"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"llama.cpp/vendor/sheredom/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 3,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"id" : "sheredom::@e4f63400efcd16a6932c",
+	"name" : "sheredom",
+	"paths" : 
+	{
+		"build" : "llama.cpp/vendor/sheredom",
+		"source" : "llama.cpp/vendor/sheredom"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
