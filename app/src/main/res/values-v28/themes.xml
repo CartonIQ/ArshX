@@ -1,0 +1,7 @@
+<resources>
+    <!-- Edge-to-edge: let the app draw into the display cutout area (insets are applied in the UI). -->
+    <style name="Theme.ArshX" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/ax_ink</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

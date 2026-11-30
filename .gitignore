@@ -1,0 +1,12 @@
+.gradle
+/local.properties
+*.apk
+*.aab
+*.gguf
+app/build/
+keystore.properties
+*.jks
+*.keystore
+*.log
+.cxx
+termux-build.sh
